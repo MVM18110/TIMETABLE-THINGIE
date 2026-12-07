@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exam Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Exam Study Planner</h1>
+  <form id="planner-form">
+
+    <fieldset>
+      <legend>About you</legend>
+      <label>Your name <input type="text" id="studentName"></label>
+      <label>Exam name <input type="text" id="examName" placeholder="e.g. Final Exams"></label>
+      <label>Study goal
+        <select id="goal">
+          <option value="pass">Pass comfortably</option>
+          <option value="good" selected>Score well</option>
+          <option value="top">Score high (top marks)</option>
+        </select>
+      </label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Subjects</legend>
+      <label>Number of subjects
+        <input type="number" id="subjectCount" min="1" max="15" required>
+      </label>
+      <div id="subjectFields"></div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Your time</legend>
+      <label>Days left for the exams <input type="number" id="daysLeft" min="1" required></label>
+      <label>Free study hours per weekday <input type="number" id="hoursPerDay" min="0.5" step="0.5" required></label>
+      <label>Free study hours on weekends (empty = same as weekdays)
+        <input type="number" id="weekendHours" min="0" step="0.5">
+      </label>
+      <label>Preferred study time
+        <select id="prefTime">
+          <option value="420">Morning (7:00)</option>
+          <option value="780">Afternoon (13:00)</option>
+          <option value="1020" selected>Evening (17:00)</option>
+          <option value="1200">Night (20:00)</option>
+        </select>
+      </label>
+      <label>Study session length (minutes) <input type="number" id="sessionLen" min="15" value="45"></label>
+      <label>Break length (minutes) <input type="number" id="breakLen" min="0" value="10"></label>
+      <label>Revision days before the exam (empty = automatic)
+        <input type="number" id="revDays" min="0">
+      </label>
+      <label class="check">
+        <input type="checkbox" id="practice" checked> Include practice tests / past papers in revision
+      </label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Days off (festivals, events, rest)</legend>
+      <div class="inline">
+        <input type="date" id="offDate">
+        <button type="button" id="addOff">Add</button>
+      </div>
+      <ul id="offList"></ul>
+    </fieldset>
+
+    <button type="submit">Create Timetable</button>
+  </form>
+
+  <section id="result"></section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

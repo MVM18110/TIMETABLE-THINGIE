@@ -1,0 +1,134 @@
+body {
+  font-family: system-ui, sans-serif;
+  background: #f4f6f8;
+  margin: 0;
+  line-height: 1.5;
+}
+
+main {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+form {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+fieldset {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  margin-bottom: 1.2rem;
+}
+
+legend {
+  font-weight: 700;
+  padding: 0 0.4rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.9rem;
+  font-weight: 600;
+}
+
+input, select {
+  display: block;
+  width: 100%;
+  padding: 0.5rem;
+  margin-top: 0.3rem;
+  box-sizing: border-box;
+  font: inherit;
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.check input {
+  width: auto;
+  margin: 0;
+}
+
+.subject-card {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 0.5rem;
+  background: #f8f9fb;
+  border: 1px solid #e1e4e8;
+  border-radius: 6px;
+  padding: 0.7rem;
+  margin-bottom: 0.7rem;
+}
+
+.subject-card label {
+  margin: 0;
+  font-size: 0.85rem;
+}
+
+.inline {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.inline input {
+  margin: 0;
+}
+
+#offList li {
+  margin: 0.3rem 0;
+}
+
+#offList button {
+  padding: 0 0.5rem;
+  margin-left: 0.4rem;
+}
+
+button {
+  background: #2c3e50;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.4rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.warning {
+  background: #fdecea;
+  border-left: 4px solid #d9534f;
+  padding: 0.7rem 1rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  background: white;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 0.6rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  background: #2c3e50;
+  color: white;
+}
+
+.revision { background: #fff4d6; }
+.off { background: #eee; color: #777; }
+.tag { font-size: 0.75rem; color: #666; }
+
+@media print {
+  form, button { display: none; }
+  body { background: white; }
+}
